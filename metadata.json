@@ -1,0 +1,6 @@
+{
+  "name": "課堂點名與分組台",
+  "description": "專為教師設計的課堂互動工具：支援匯入 CSV 或貼上學生名單，提供附帶動畫與音效的隨機抽籤（可設重複或不重複），以及視覺化自動分組。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
